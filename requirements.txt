@@ -1,0 +1,175 @@
+Build a mobile application for personal expense tracking.
+
+## Goal
+
+Create an offline-first personal finance app that allows a single user to track expenses, income, budgets, and spending trends.
+
+The application is intended for personal use, not multi-user SaaS.
+
+## Technology Requirements
+
+* Flutter
+* Material Design 3
+* SQLite for local storage
+* No backend
+* No cloud dependencies
+* Android-first, but compatible with iOS
+* Clean architecture
+* Repository pattern
+* Dependency injection
+* Feature-based folder structure
+
+## Core Features
+
+### Expense Management
+
+Users can:
+
+* Create, edit, and delete expenses
+* Record:
+
+  * amount
+  * date
+  * category
+  * account
+  * description
+  * optional tags
+
+### Income Management
+
+Users can:
+
+* Create, edit, and delete income records
+* Associate income with an account
+
+### Categories
+
+Users can:
+
+* Create custom categories
+* Edit categories
+* Delete categories
+* Assign colors and icons
+
+Examples:
+
+* Food
+* Transportation
+* Housing
+* Entertainment
+* Healthcare
+* Utilities
+
+### Accounts
+
+Users can manage multiple accounts:
+
+* Cash
+* Bank Account
+* Credit Card
+* Savings
+
+Each transaction belongs to one account.
+
+### Budgets
+
+Users can:
+
+* Create monthly budgets
+* Define limits per category
+* View budget consumption
+* Receive visual warnings when approaching or exceeding limits
+
+### Dashboard
+
+The home screen should display:
+
+* Current month expenses
+* Current month income
+* Net balance
+* Top spending categories
+* Budget status
+
+### Analytics
+
+Provide:
+
+* Monthly spending trends
+* Category breakdowns
+* Income vs expenses
+* Pie charts
+* Bar charts
+* Time-based filtering
+
+### Search and Filters
+
+Support filtering by:
+
+* Date range
+* Category
+* Account
+* Amount range
+* Tags
+
+## Data Storage
+
+Use SQLite.
+
+Create normalized tables for:
+
+* accounts
+* categories
+* expenses
+* income
+* budgets
+* tags
+* transaction_tags
+
+Include migrations and seed data.
+
+## User Experience
+
+Requirements:
+
+* Fast startup
+* Fully functional offline
+* Responsive UI
+* Dark mode
+* Light mode
+* Accessibility support
+
+## Export Features
+
+Users can:
+
+* Export data to CSV
+* Export data to JSON
+
+## Non-Goals
+
+Do not implement:
+
+* User authentication
+* Login screens
+* Cloud synchronization
+* Subscription systems
+* Ads
+* Social features
+* Shared accounts
+
+## Deliverables
+
+Generate:
+
+1. Complete project structure
+2. Database schema
+3. Entity models
+4. Repository interfaces
+5. SQLite implementation
+6. State management setup
+7. Navigation structure
+8. Main screens
+9. Reusable UI components
+10. Example seed data
+
+Focus on clean, maintainable, production-quality code.
